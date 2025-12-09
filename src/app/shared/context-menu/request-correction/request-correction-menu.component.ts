@@ -138,6 +138,12 @@ export class RequestCorrectionMenuComponent extends ContextMenuEntryComponent im
           this.translate.instant('item.page.context-menu.options.request-correction.error.403')
         );
         break;
+      case 422:
+        this.notificationService.warning(
+          null,
+          this.translate.instant('context-menu.actions.request-correction.error.422'),
+        );
+        break;
       default :
         this.notificationService.error(
           null,
